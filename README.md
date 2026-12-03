@@ -128,11 +128,7 @@ Examples include:
 
 ## 📁 Project Files
 
-**Power BI Dashboard File:** `Dashboard RAW.pbix`
-
-The PBIX file is available in this repository.
-
-[Download Power BI Dashboard](./Dashboard%20RAW.pbix)
+- **Power BI Dashboard:** [Download PBIX File](./Frosty_Wheels_PowerBI_Dashboard.pbix)
 
 ## 🚀 How to Open the Dashboard
 
