@@ -110,7 +110,21 @@ Examples include:
 
 ## 🖼️ Dashboard Preview
 
-Dashboard screenshots will be added here to showcase the different report pages.
+### 1. Sales Performance Overview
+![Sales Performance](sales-performance.png)
+
+### 2. Customer Analysis
+![Customer Analysis](customer-analysis.png)
+
+### 3. Product Analysis
+![Product Analysis](product-analysis.png)
+
+### 4. Inventory Analysis
+![Inventory Analysis](inventory-analysis.png)
+
+### 5. Delivery & Payment Analysis
+![Delivery & Payment Analysis](delivery-payment-analysis.png)
+
 
 ## 📁 Project Files
 
