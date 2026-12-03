@@ -1,74 +1,151 @@
-# Frosty Wheels – Power BI Dashboard
+# FROSTY WHEELS – POWER BI DASHBOARD PROJECT
 
-## Project Overview
-Frosty Wheels is a business intelligence project developed using Power BI to analyze business performance across sales, customers, products, inventory, deliveries, and payments.
+## 📌 Project Overview
 
-The goal of this project is to transform business data into meaningful insights through interactive dashboards and visualizations.
+The **Frosty Wheels Power BI Dashboard** is an interactive Business Intelligence project developed using Microsoft Power BI to analyze business performance and generate meaningful insights.
 
-## Dashboard Pages
+This project focuses on six major business areas: Sales Performance, Customer Demand, Product Profitability, Inventory Management, Delivery Operations, and Payment Status.
+
+The dashboard transforms business data into interactive visual reports to support data-driven decision-making.
+
+## 🎯 Project Objectives
+
+- Analyze overall sales performance and revenue trends.
+- Understand customer purchasing behavior.
+- Identify best-selling products and product revenue.
+- Monitor inventory and stock availability.
+- Evaluate delivery operations and delivery statuses.
+- Track payment transactions and payment statuses.
+- Present business insights through interactive dashboards.
+
+## 💼 Business Problems
+
+The project addresses the following business questions:
+
+- How is the business performing in terms of revenue and orders?
+- Which customers contribute the most revenue?
+- Which products generate the highest sales?
+- How can inventory levels be monitored?
+- What is the status of deliveries?
+- What is the distribution of payment statuses?
+
+## 📊 Dashboard Pages
 
 ### 1. Sales Performance Overview
-- Total Revenue
-- Total Orders
-- Total Quantity Sold
-- Average Order Value
-- Monthly Revenue Trends
-- Product and Category Performance
+- Analyze total revenue.
+- Monitor total orders.
+- Understand sales performance.
+- Explore monthly sales trends.
 
 ### 2. Customer Analysis
-- Total Customers
-- Customer Revenue
-- Average Spend per Customer
-- Repeat Customer Analysis
-- Customer Segmentation
-- Customer Revenue by City
+- Total customers.
+- Total customer revenue.
+- Average spend per customer.
+- Repeat customer analysis.
+- Customer revenue by city.
+- Top 10 customers by revenue.
 
 ### 3. Product Analysis
-- Total Products
-- Best-Selling Product
-- Total Quantity Sold
-- Product Revenue
-- Product-wise Sales Comparison
+- Total products.
+- Best-selling product.
+- Total quantity sold.
+- Product revenue.
 
 ### 4. Inventory Analysis
-- Total Products in Stock
-- Total Stock Quantity
-- Total Inventory Value
-- Low Stock Products
-- Warehouse-wise Inventory Distribution
+- Monitor stock quantity.
+- Compare stock quantity with reorder levels.
+- Analyze inventory availability.
 
 ### 5. Delivery & Payment Analysis
-- Total Deliveries
-- Delivered Orders
-- Pending Deliveries
-- Successful Payments
-- Delivery Status Distribution
-- Payment Status Analysis
+- Monitor delivery statuses.
+- Analyze payment statuses.
+- View delivery status distribution.
+- Explore monthly delivery trends.
 
-## Tools & Technologies
-- **Power BI** – Dashboard development and data visualization
-- **DAX** – Measures and calculated columns
-- **MySQL** – Data storage and data analysis
+## 📈 Key Performance Indicators (KPIs)
 
-## Key Features
-- Five interactive dashboard pages
-- KPI cards for important business metrics
-- Interactive slicers and filters
-- Data-driven charts and visualizations
-- Consistent dashboard design and navigation
+The dashboard includes business metrics such as:
 
-## Project File
+- Total Revenue
+- Total Orders
+- Total Customers
+- Average Spend per Customer
+- Repeat Customers
+- Total Products
+- Total Quantity Sold
+- Product Revenue
+- Stock Quantity
+- Reorder Level
 
-Download the Power BI report:
+## ✨ Key Features
 
-[Download Frosty Wheels Power BI Dashboard (.pbix)](./Frosty_Wheels_Sales_Analytics.pbix)
+- Interactive dashboard pages.
+- Business-focused KPI cards.
+- Data visualization using charts and graphs.
+- Customer and product performance analysis.
+- Inventory monitoring.
+- Delivery and payment status analysis.
+- Interactive filtering and navigation.
 
-Open the downloaded file using Power BI Desktop to explore the report.
+## 🛠️ Tools & Technologies
 
-## Project Objective
-This project demonstrates practical skills in data analysis, data modeling, DAX calculations, and business intelligence reporting.
+- Microsoft Power BI
+- Power Query
+- DAX
+- MySQL
+
+## 🧮 DAX Measures
+
+The project uses DAX measures to calculate business metrics.
+
+Examples include:
+
+- Total Revenue
+- Total Orders
+- Total Customer Revenue
+- Average Spend per Customer
+- Repeat Customers
+- Total Quantity Sold
+- Product Revenue
+
+## 🖼️ Dashboard Preview
+
+Dashboard screenshots will be added here to showcase the different report pages.
+
+## 📁 Project Files
+
+**Power BI Dashboard File:** `Dashboard RAW.pbix`
+
+The PBIX file is available in this repository.
+
+[Download Power BI Dashboard](./Dashboard%20RAW.pbix)
+
+## 🚀 How to Open the Dashboard
+
+1. Download the PBIX file from this repository.
+2. Install Microsoft Power BI Desktop.
+3. Open the downloaded PBIX file.
+4. Explore the dashboard pages and interactive visuals.
+
+## 💡 Key Learning Outcomes
+
+- Developing interactive dashboards using Power BI.
+- Creating DAX measures for business calculations.
+- Analyzing sales and customer performance.
+- Understanding product profitability.
+- Monitoring inventory and delivery operations.
+- Presenting business information through data visualization.
+
+## 👩‍💻 Author
+
+**P M Hindu Priya**
+
+B.Com (Honours) - Computer Application
+
+Interested in Data Analytics and Business Intelligence.
+
+**GitHub:** https://github.com/hindupriya199-web
 
 ---
 
-**Project:** Frosty Wheels – Power BI Dashboard  
-**Created using:** Power BI, DAX and MySQL
+⭐ Thank you for visiting my Frosty Wheels Power BI Dashboard Project!
